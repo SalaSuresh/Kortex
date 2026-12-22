@@ -1,0 +1,90 @@
+/* Custom Color Variables for Minimalist Black, White & Gray Theme */
+:root {
+  --font-primary: 'Product Sans', 'Google Sans', 'Plus Jakarta Sans', 'Inter', -apple-system, sans-serif;
+  
+  /* Light Mode Tokens */
+  --bg-primary: #ffffff;
+  --bg-secondary: #f4f4f5;
+  --bg-tertiary: #e4e4e7;
+  --text-primary: #09090b;
+  --text-secondary: #71717a;
+  --border-color: #e4e4e7;
+  --shadow-color: rgba(0, 0, 0, 0.05);
+  --accent-color: #000000;
+  --accent-hover: #27272a;
+}
+
+/* Dark Mode Tokens (toggled via .dark-mode class on body or container) */
+.dark-mode {
+  --bg-primary: #09090b;
+  --bg-secondary: #18181b;
+  --bg-tertiary: #27272a;
+  --text-primary: #f4f4f5;
+  --text-secondary: #a1a1aa;
+  --border-color: #27272a;
+  --shadow-color: rgba(0, 0, 0, 0.5);
+  --accent-color: #ffffff;
+  --accent-hover: #e4e4e7;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: var(--font-primary);
+  transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+}
+
+body {
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  overflow-x: hidden;
+  height: 100vh;
+}
+
+#root {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg-secondary);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--text-secondary);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--text-primary);
+}
+
+/* Micro-Animations & General Styles */
+button, input, textarea {
+  font-family: var(--font-primary);
+  outline: none;
+}
+
+button {
+  cursor: pointer;
+}
+
+.fade-in {
+  animation: fadeIn 0.4s ease-out forwards;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

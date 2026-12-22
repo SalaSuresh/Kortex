@@ -1,0 +1,27 @@
+/* Base layout containers and wrapper styles */
+.app-container {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  overflow: hidden;
+}
+
+/* Screen Wrapper base layout */
+.screen-wrapper {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  max-width: 1500px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 2rem;
+  overflow: hidden;
+}
+
+.screen-wrapper.chat-wrapper {
+  padding: 0.5rem 1rem;
+  width: 100%;
+  max-width: 60%;
+}
